@@ -7,3 +7,6 @@ Run: `python src/bloom.py`
 
 ---
 *Released under the MIT License by Sassywow.*
+
+---
+*Released under the MIT License by jocck96.*
